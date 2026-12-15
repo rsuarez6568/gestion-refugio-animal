@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI para Gestión de Refugio Animal">
+    <title>UI Kit | Gestión de Refugio Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <!-- PRESENTACION -->
+        <header class="seccion">
+            <h1>🐾 UI Kit - Gestión de Refugio Animal</h1>
+
+            <p>
+                Biblioteca de componentes visuales reutilizables,
+                desarrollada con HTML5 y CSS3.
+            </p>
+        </header>
+
+
+        <!-- BOTONES -->
+        <section class="seccion">
+
+            <h2>1. Botones del sistema</h2>
+
+            <p>
+                Botones utilizados para realizar diferentes
+                acciones dentro del refugio.
+            </p>
+
+            <div class="grupo-botones">
+
+                <button type="button" class="btn btn-primario">
+                    Registrar animal
+                </button>
+
+                <button type="button" class="btn btn-secundario">
+                    Ver detalles
+                </button>
+
+                <button type="button" class="btn btn-peligro">
+                    Eliminar registro
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section class="seccion">
+
+            <h2>2. Formulario de registro</h2>
+
+            <p>
+                Ejemplo de campos para registrar animales
+                que ingresan al refugio.
+            </p>
+
+            <form class="formulario">
+
+                <div class="form-grupo">
+
+                    <label for="nombre" class="form-label">
+                        Nombre del animal:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        class="form-control"
+                        placeholder="Ejemplo: Max"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-grupo">
+
+                    <label for="tipo" class="form-label">
+                        Tipo de animal:
+                    </label>
+
+                    <select
+                        id="tipo"
+                        name="tipo"
+                        class="form-control"
+                        required
+                    >
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+
+                </div>
+
+                <div class="form-grupo">
+
+                    <label for="estado" class="form-label">
+                        Estado de salud:
+                    </label>
+
+                    <select
+                        id="estado"
+                        name="estado"
+                        class="form-control"
+                        required
+                    >
+                        <option value="">Seleccione el estado</option>
+                        <option value="estable">Estable</option>
+                        <option value="observacion">En observación</option>
+                        <option value="urgente">Urgente</option>
+                    </select>
+
+                </div>
+
+                <small class="form-ayuda">
+                    Complete los campos para registrar la información.
+                </small>
+
+                <br>
+
+                <button type="button" class="btn btn-primario">
+                    Guardar información
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- TARJETAS -->
+        <section class="seccion">
+
+            <h2>3. Tarjetas de animales</h2>
+
+            <p>
+                Ejemplos de tarjetas para visualizar animales
+                registrados en el refugio.
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">Max 🐶</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Perro rescatado que actualmente
+                            necesita atención veterinaria.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-alta">
+                                Prioridad alta
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">Luna 🐱</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Gata rescatada que permanece
+                            bajo observación médica.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-media">
+                                Prioridad media
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">Rocky 🐕</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Perro recuperado que se encuentra
+                            disponible para adopción.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-baja">
+                                Prioridad baja
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- INDICADORES -->
+        <section class="seccion">
+
+            <h2>4. Indicadores de prioridad</h2>
+
+            <p>
+                Colores utilizados para identificar
+                los niveles de atención de los animales.
+            </p>
+
+            <div class="grupo-badges">
+
+                <span class="badge badge-alta">
+                    Prioridad alta
+                </span>
+
+                <span class="badge badge-media">
+                    Prioridad media
+                </span>
+
+                <span class="badge badge-baja">
+                    Prioridad baja
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>
+                UI Kit - Gestión de Refugio Animal | Actividad #5
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

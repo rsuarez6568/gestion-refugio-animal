@@ -1,0 +1,449 @@
+/* 1. VARIABLES DEL DESIGN SYSTEM */
+
+:root {
+
+    /* Colores principales */
+    --color-primario: #26734d;
+    --color-secundario: #286a9b;
+    --color-peligro: #c62828;
+
+    /* Colores de estados */
+    --color-exito: #218344;
+    --color-advertencia: #b86b00;
+
+    /* Colores generales */
+    --color-fondo: #f4f8f5;
+    --color-blanco: #ffffff;
+    --color-texto: #263238;
+    --color-texto-secundario: #52645b;
+    --color-borde: #cbdcd0;
+
+    /* Tipografia */
+    --fuente-principal: Arial, Helvetica, sans-serif;
+
+    --texto-normal: 16px;
+    --texto-pequeno: 14px;
+    --titulo-principal: 30px;
+    --titulo-seccion: 24px;
+
+    /* Espaciados */
+    --espacio-pequeno: 8px;
+    --espacio-medio: 16px;
+    --espacio-grande: 24px;
+
+    /* Bordes */
+    --radio-borde: 10px;
+
+}
+
+
+/* 2. MODELO DE CAJAS */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+/* 3. ESTILOS GENERALES */
+
+body {
+    margin: 0;
+    padding: var(--espacio-grande);
+
+    font-family: var(--fuente-principal);
+    font-size: var(--texto-normal);
+
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+
+    line-height: 1.6;
+}
+
+
+/* 4. TITULOS */
+
+h1 {
+    font-size: var(--titulo-principal);
+    color: var(--color-primario);
+}
+
+h2 {
+    font-size: var(--titulo-seccion);
+    color: var(--color-texto);
+}
+
+h3 {
+    font-size: 20px;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+
+/* 5. CONTENEDORES */
+
+.contenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.seccion {
+    margin-bottom: 40px;
+}
+
+.seccion h2 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-borde);
+}
+
+
+/* 6. ELEMENTOS GENERALES */
+
+p {
+    margin-bottom: var(--espacio-medio);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* 7. ACCESIBILIDAD */
+
+:focus-visible {
+    outline: 3px solid var(--color-secundario);
+    outline-offset: 3px;
+}
+
+
+/* 8. BASE PARA DISEÑO ADAPTABLE */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: var(--espacio-medio);
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+}
+/* 9. COMPONENTES UI - BOTONES */
+
+/* Estilo general de los botones */
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: var(--radio-borde);
+    font-family: var(--fuente-principal);
+    font-size: var(--texto-normal);
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Boton primario */
+
+.btn-primario {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #195c3b;
+}
+
+/* Boton secundario */
+
+.btn-secundario {
+    background-color: var(--color-secundario);
+    color: white;
+}
+
+.btn-secundario:hover {
+    background-color: #174e76;
+}
+
+/* Boton peligro */
+
+.btn-peligro {
+    background-color: var(--color-peligro);
+    color: white;
+}
+
+.btn-peligro:hover {
+    background-color: #9e1b1b;
+}
+
+/* Efecto al navegar con teclado */
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-advertencia);
+    outline-offset: 3px;
+}
+
+/* Organizacion de los botones */
+
+.grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 480px) {
+
+    .grupo-botones {
+        flex-direction: column;
+    }
+
+    .grupo-botones .btn {
+        width: 100%;
+    }
+
+}
+
+/* 10. COMPONENTES UI - FORMULARIOS */
+/* Contenedor del formulario */
+
+.formulario {
+    width: 100%;
+    max-width: 550px;
+    padding: 24px;
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Separacion entre campos */
+
+.form-grupo {
+    margin-bottom: 18px;
+}
+
+/* Etiquetas de los campos */
+
+.form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: var(--texto-pequeno);
+    font-weight: bold;
+}
+
+/* Campos de texto y listas desplegables */
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    background-color: var(--color-blanco);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-size: var(--texto-normal);
+    transition: border-color 0.3s ease;
+}
+
+/* Efecto al seleccionar un campo */
+
+.form-control:focus {
+    border-color: var(--color-primario);
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+/* Texto de ayuda debajo del campo */
+
+.form-ayuda {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: var(--color-texto-secundario);
+}
+
+/* Ajustes para dispositivos moviles */
+
+@media (max-width: 480px) {
+
+    .formulario {
+        padding: 16px;
+    }
+
+    .form-control {
+        font-size: 16px;
+    }
+
+}
+/* 11. COMPONENTES UI - TARJETAS */
+/* Contenedor de las tarjetas */
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Estilo general de cada tarjeta */
+
+.tarjeta {
+    min-width: 0;
+    overflow: hidden;
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen del animal */
+
+.tarjeta-imagen {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* Contenido de la tarjeta */
+
+.tarjeta-contenido {
+    padding: 20px;
+}
+
+/* Nombre del animal */
+
+.tarjeta-titulo {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: var(--color-primario);
+}
+
+/* Descripcion */
+
+.tarjeta-descripcion {
+    margin-bottom: 16px;
+    font-size: var(--texto-pequeno);
+    color: var(--color-texto-secundario);
+}
+
+/* Parte inferior de la tarjeta */
+
+.tarjeta-pie {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Adaptacion para tablets */
+
+@media (max-width: 768px) {
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 480px) {
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-contenido {
+        padding: 16px;
+    }
+
+    .tarjeta-imagen {
+        height: 180px;
+    }
+
+}
+/* 12. COMPONENTES UI - BADGES DE PRIORIDAD */
+/* Estilo general de los indicadores */
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Prioridad alta */
+
+.badge-alta {
+    background-color: #fde8e8;
+    color: #991b1b;
+    border: 1px solid #f5bcbc;
+}
+
+/* Prioridad media */
+
+.badge-media {
+    background-color: #fff0d6;
+    color: #92400e;
+    border: 1px solid #f2cf91;
+}
+
+/* Prioridad baja */
+
+.badge-baja {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #a7e3bb;
+}
+
+/* Contenedor para organizar los indicadores */
+
+.grupo-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
