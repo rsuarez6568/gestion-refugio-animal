@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Gestión de animales alojados en el Refugio Huellas Seguras.">
     <title>Inicio | Refugio Huellas Seguras</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
+
 <body>
-    <header>
-        <img
-            src="assets/img/logo-huellas.png"
-            alt="Logo del Refugio Huellas Seguras"
-            width="110"
-        >
+    <header class="encabezado">
+
+        <img src="assets/img/logo-huellas.png" alt="Logo del Refugio Huellas Seguras" width="110">
 
         <h1>Refugio Huellas Seguras</h1>
         <p>Gestión y seguimiento de animales bajo cuidado.</p>
@@ -26,7 +26,7 @@
         </nav>
     </header>
 
-    <main>
+    <main class="contenedor">
         <section>
             <h2>Panel del refugio</h2>
             <p>
@@ -36,56 +36,99 @@
             </p>
         </section>
 
-        <section>
+        <section class="seccion">
+
             <h2>Capacidad actual</h2>
 
-            <article>
-                <h3>Animales alojados</h3>
-                <p>El refugio mantiene 32 animales en sus áreas de atención.</p>
-            </article>
+            <div class="contenedor-tarjetas">
 
-            <article>
-                <h3>Espacios disponibles</h3>
-                <p>Actualmente existen 8 espacios disponibles para nuevos ingresos.</p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Animales alojados</h3>
+                        <p class="tarjeta-descripcion">
+                            El refugio mantiene 32 animales en sus áreas de atención.
+                        </p>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Valoración veterinaria</h3>
-                <p>6 animales se encuentran pendientes de valoración o tratamiento.</p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Espacios disponibles</h3>
+                        <p class="tarjeta-descripcion">
+                            Actualmente existen 8 espacios disponibles para nuevos ingresos.
+                        </p>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Procesos de adopción</h3>
-                <p>10 animales participan en procesos de adopción responsable.</p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Valoración veterinaria</h3>
+                        <p class="tarjeta-descripcion">
+                            6 animales se encuentran pendientes de valoración o tratamiento.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Procesos de adopción</h3>
+                        <p class="tarjeta-descripcion">
+                            10 animales participan en procesos de adopción responsable.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
         </section>
 
-        <section>
+        <section class="seccion">
+
             <h2>Áreas de atención</h2>
 
-            <article>
-                <h3>Recepción y valoración</h3>
-                <p>
-                    En esta área se registra el ingreso y se determina
-                    la condición inicial de cada animal.
-                </p>
-            </article>
+            <div class="contenedor-tarjetas">
 
-            <article>
-                <h3>Recuperación</h3>
-                <p>
-                    Los animales reciben seguimiento durante su tratamiento
-                    y proceso de recuperación.
-                </p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
 
-            <article>
-                <h3>Adopción responsable</h3>
-                <p>
-                    Los animales que reciben el alta pueden iniciar
-                    la búsqueda de un hogar adecuado.
-                </p>
-            </article>
+                        <h3 class="tarjeta-titulo">Recepción y valoración</h3>
+
+                        <p class="tarjeta-descripcion">
+                            En esta área se registra el ingreso y se determina
+                            la condición inicial de cada animal.
+                        </p>
+
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">Recuperación</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Los animales reciben seguimiento durante su tratamiento
+                            y proceso de recuperación.
+                        </p>
+
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">Adopción responsable</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Los animales que reciben el alta pueden iniciar
+                            la búsqueda de un hogar adecuado.
+                        </p>
+
+                    </div>
+                </article>
+
+            </div>
+
         </section>
     </main>
 
@@ -95,4 +138,5 @@
         </p>
     </footer>
 </body>
+
 </html>

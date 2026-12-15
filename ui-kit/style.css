@@ -78,7 +78,9 @@ h3 {
     font-size: 20px;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     margin-top: 0;
 }
 
@@ -154,6 +156,7 @@ img {
     }
 
 }
+
 /* 9. COMPONENTES UI - BOTONES */
 
 /* Estilo general de los botones */
@@ -307,6 +310,7 @@ img {
     }
 
 }
+
 /* 11. COMPONENTES UI - TARJETAS */
 /* Contenedor de las tarjetas */
 
@@ -403,6 +407,7 @@ img {
     }
 
 }
+
 /* 12. COMPONENTES UI - BADGES DE PRIORIDAD */
 /* Estilo general de los indicadores */
 
@@ -446,4 +451,162 @@ img {
     flex-wrap: wrap;
     gap: 12px;
     align-items: center;
+}
+
+/* 13. LAYOUT GENERAL DEL SISTEMA */
+/* Encabezado */
+
+.encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    margin-bottom: 30px;
+    background-color: var(--color-blanco);
+    border-radius: var(--radio-borde);
+}
+
+.encabezado h1,
+.encabezado p {
+    margin: 0;
+    text-align: center;
+}
+
+/* Navegacion */
+
+.encabezado nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.encabezado nav a {
+    color: var(--color-primario);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.encabezado nav a:hover {
+    text-decoration: underline;
+}
+
+.encabezado nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+
+main.contenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Pie de pagina */
+
+footer {
+    text-align: center;
+    padding: 24px;
+    margin-top: 30px;
+    color: var(--color-texto-secundario);
+    font-size: 14px;
+}
+
+/* Navegacion en tablets y celulares */
+
+@media (max-width: 767px) {
+
+    .encabezado {
+        padding: 16px;
+    }
+
+    .encabezado nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+}
+
+/* 14. AJUSTES DEL FORMULARIO */
+.formulario {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+fieldset.form-grupo {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    padding: 16px;
+}
+
+fieldset.form-grupo legend {
+    padding: 0 6px;
+}
+
+/* 15. ALINEACION DE LA SECCION DE REGISTRO */
+
+.seccion-registro {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* 16. TABLA DE ANIMALES ALOJADOS */
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: var(--radio-borde);
+}
+
+.tabla-animales {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-blanco);
+}
+
+.tabla-animales caption {
+    padding: 12px;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+.tabla-animales th {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tabla-animales td {
+    padding: 12px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.tabla-animales tbody tr:nth-child(even) {
+    background-color: var(--color-fondo);
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 480px) {
+
+    .tabla-animales {
+        min-width: 650px;
+    }
+
+    .tabla-animales th,
+    .tabla-animales td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
 }
